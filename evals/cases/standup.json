@@ -1,0 +1,14 @@
+{
+  "title": "Launch Standup",
+  "meeting_date": "2026-05-30",
+  "attendees": ["Priya", "Sam", "Sandeep"],
+  "summary": "Team reviewed the API migration. The auth token refresh is the launch blocker, and the public launch was moved to the 15th for buffer.",
+  "decisions": [
+    {"description": "Push the public launch to the 15th", "rationale": "give the team buffer"}
+  ],
+  "action_items": [
+    {"description": "Deploy the token refresh fix", "owner": "Sam", "due_date": "2026-06-05", "priority": "high"},
+    {"description": "Run load tests and write up results", "owner": "Sandeep", "due_date": null, "priority": "medium"},
+    {"description": "Update the status page copy", "owner": "Priya", "due_date": null, "priority": "low"}
+  ]
+}

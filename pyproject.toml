@@ -1,0 +1,24 @@
+[project]
+name = "meeting-extractor"
+version = "1.0.0"
+description = "Turn meeting transcripts into summaries, decisions, and assigned action items using Claude."
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40",
+    "pydantic>=2.0",
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+meetingextractor = "meetingextractor.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["meetingextractor"]

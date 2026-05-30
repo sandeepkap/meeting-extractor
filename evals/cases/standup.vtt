@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:06.000
+Priya: Morning everyone. Quick standup. Let's start with the API migration.
+
+2
+00:00:06.000 --> 00:00:14.000
+Sam: The auth service is the blocker. I'll get the token refresh fix deployed by Friday, it's critical for the launch.
+
+3
+00:00:14.000 --> 00:00:20.000
+Priya: Good. Sandeep, can you take the load testing once Sam's fix is in?
+
+4
+00:00:20.000 --> 00:00:27.000
+Sandeep: Yeah, I'll run the load tests early next week and write up the results.
+
+5
+00:00:27.000 --> 00:00:35.000
+Priya: We decided to push the public launch to the 15th to give us buffer. Everyone okay with that?
+
+6
+00:00:35.000 --> 00:00:40.000
+Sam: Works for me. When you get a chance, someone should update the status page copy, low priority.
+
+7
+00:00:40.000 --> 00:00:44.000
+Priya: I'll handle the status page. That's it, thanks all.
